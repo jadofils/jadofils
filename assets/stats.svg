@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="225" viewBox="0 0 450 225" role="img" aria-label="GitHub Stats">
+<style>
+  .t { font: 600 18px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #2F81F7; }
+  .l { font: 400 14px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #8b949e; }
+  .v { font: 700 14px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #2F81F7; }
+  .s { font: 400 11px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #8b949e; }
+</style>
+<rect x="0.5" y="0.5" width="449" height="224" rx="10" fill="none" stroke="#8b949e" stroke-opacity="0.35"/>
+<text x="25" y="38" class="t">GitHub Stats</text>
+<circle cx="31" cy="67" r="4" fill="#2F81F7"/>
+<text x="45" y="72" class="l">Original repositories</text>
+<text x="420" y="72" class="v" text-anchor="end">77</text>
+<circle cx="31" cy="92" r="4" fill="#2F81F7"/>
+<text x="45" y="97" class="l">Stars earned</text>
+<text x="420" y="97" class="v" text-anchor="end">14</text>
+<circle cx="31" cy="117" r="4" fill="#2F81F7"/>
+<text x="45" y="122" class="l">Contributions (last year)</text>
+<text x="420" y="122" class="v" text-anchor="end">15,788</text>
+<circle cx="31" cy="142" r="4" fill="#2F81F7"/>
+<text x="45" y="147" class="l">Commits (last year)</text>
+<text x="420" y="147" class="v" text-anchor="end">15,737</text>
+<circle cx="31" cy="167" r="4" fill="#2F81F7"/>
+<text x="45" y="172" class="l">Pull requests (last year)</text>
+<text x="420" y="172" class="v" text-anchor="end">24</text>
+<circle cx="31" cy="192" r="4" fill="#2F81F7"/>
+<text x="45" y="197" class="l">Followers</text>
+<text x="420" y="197" class="v" text-anchor="end">7</text>
+</svg>
