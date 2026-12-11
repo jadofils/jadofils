@@ -118,6 +118,14 @@ AI & Machine Learning     ███████████░░░░░░░
     </td>
   </tr>
   <tr>
+    <td align="center" width="150"><img src="https://img.icons8.com/fluency/48/server.png" width="28"/><br/><b>Backend: Node.js &amp; PHP</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,php,laravel" alt="nodejs,express,nestjs,php,laravel"/><br/>
+      <img src="https://img.shields.io/badge/Laravel_REST_APIs-0f172a?style=flat-square&logo=laravel&logoColor=FF2D20" alt="Laravel REST APIs"/>
+      <img src="https://img.shields.io/badge/Blade-0f172a?style=flat-square&logo=laravel&logoColor=FF2D20" alt="Blade"/>
+    </td>
+  </tr>
+  <tr>
     <td align="center" width="150"><img src="https://img.icons8.com/fluency/48/server.png" width="28"/><br/><b>APIs &amp; Web Services</b></td>
     <td>
       <img src="https://skillicons.dev/icons?i=graphql,postman" alt="graphql,postman"/><br/>
@@ -172,9 +180,9 @@ AI & Machine Learning     ███████████░░░░░░░
     </td>
   </tr>
   <tr>
-    <td align="center" width="150"><img src="https://img.icons8.com/fluency/48/monitor.png" width="28"/><br/><b>Frontend &amp; JavaScript</b></td>
+    <td align="center" width="150"><img src="https://img.icons8.com/fluency/48/monitor.png" width="28"/><br/><b>Frontend</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,html,css,nodejs,express,nestjs" alt="react,nextjs,angular,ts,js,html,css,nodejs,express,nestjs"/><br/>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,html,css,tailwind" alt="react,nextjs,angular,ts,js,html,css,tailwind"/><br/>
       <img src="https://img.shields.io/badge/Thymeleaf-0f172a?style=flat-square&logo=thymeleaf&logoColor=005F0F" alt="Thymeleaf"/>
       <img src="https://img.shields.io/badge/JSP-0f172a?style=flat-square" alt="JSP"/>
       <img src="https://img.shields.io/badge/JavaFX-0f172a?style=flat-square&logo=openjdk&logoColor=white" alt="JavaFX"/>
@@ -247,7 +255,7 @@ AI & Machine Learning     ███████████░░░░░░░
   </tr>
 </table>
 
-<sub>Also shipped work in PHP/Laravel, Python/Django &amp; FastAPI, and Flutter/Dart.</sub>
+<sub>Also shipped work in Python/Django &amp; FastAPI, and Flutter/Dart.</sub>
 
 ---
 
